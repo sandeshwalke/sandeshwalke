@@ -24,8 +24,8 @@
 
 | Project | Tech | Repo Link |
 |--------|------|-----------|
-| WheelAssist | Java, Springboot, JPA, REST API, ReactJS, HTML, CSS, JS, Spring Security, JWT, MySQL  | 🔗 [View repo]([https://github.com/sandeshwalke/SpringCore](https://github.com/sandeshwalke/CRUD-Student-JPA](https://github.com/sandeshwalke/WheelAssist))) |
-| Master Quiz Application | Java, Spring Boot, JPA, MySQL, REST API, HTML, CSS, JS |🔗 [View repo]([https://github.com/sandeshwalke/APIKeyGenerator-Manager](https://github.com/sandeshwalke/MasterQuiz)))
+| WheelAssist | Java, Springboot, JPA, REST API, ReactJS, HTML, CSS, JS, Spring Security, JWT, MySQL  | 🔗 [View repo](https://github.com/sandeshwalke/CRUD-Student-JPA](https://github.com/sandeshwalke/WheelAssist)) |
+| MasterQuiz | Java, Spring Boot, JPA, MySQL, REST API, HTML, CSS, JS |🔗 [View repo](https://github.com/sandeshwalke/APIKeyGenerator-Manager)) |
 | APIKeyGenerator and Manager| Java, Spring Boot, JPA, MySQL, REST API| 🔗 [View repo](https://github.com/sandeshwalke/APIKeyGenerator-Manager)) |
 
 
